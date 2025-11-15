@@ -90,6 +90,26 @@ Stores:
 - `/dashboard/index.html`  
 - `/weekly-reports/report-YYYY-MM-DD.json`
 
+***🪣 S3 Bucket Requirements***
+Your dashboard bucket must:
+- Enable Static Website Hosting
+- Set index.html as index document
+- Allow public read via this policy:
+```
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "PublicRead",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::cloud-cost-tracker-dashboard-pranit/*"
+    }
+  ]
+}
+```
+
 ### 🔹 4. **Lambda Function**
 
 The Lambda generates weekly cost reports using the code:
