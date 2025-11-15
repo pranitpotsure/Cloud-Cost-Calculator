@@ -190,3 +190,30 @@ Open S3 static website URL
 - Create Lambda + IAM role
 - Add EventBridge schedule
 - Test the system end-to-end
+
+---
+## 📸 Project Screenshots
+
+### 🧾 AWS Cost Explorer
+![AWS Cost Explorer](img/AWS%20Cost%20Explorer.png)
+
+### 🔔 CloudWatch Billing Alarm
+![Billing Alarm](img/Biling%20alarm.png)
+
+### 🪣 Dashboard S3 Bucket
+![Dashboard Bucket](img/Dahboard%20buket.png)
+
+### 📊 Dashboard UI
+![Dashboard UI](img/Dashbord%20UI.png)
+
+### ⏱️ EventBridge Weekly Rule
+![EventBridge Rule](img/Eventbridge%20rule.png)
+
+### 🔐 IAM Roles
+![IAM Roles](img/IAM%20Roles.png)
+
+### 📡 SNS Topic
+![SNS Topic](img/SNS%20Topic.png)
+
+### 📬 Billing Alert Email Notification
+![Alert Email](img/alert%20mail.png)
