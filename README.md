@@ -194,6 +194,8 @@ Open S3 static website URL
 ---
 ## 📸 Project Screenshots
 
+### 🧾 Project Workflow
+![Project Workflow](https://github.com/pranitpotsure/Cloud-Cost-Calculator/blob/main/img/Workflow.png)
 ### 🧾 AWS Cost Explorer
 ![AWS Cost Explorer](img/AWS%20Cost%20Explorer.png)
 
